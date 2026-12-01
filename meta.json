@@ -1,0 +1,5 @@
+{
+  "description": "gitignore for AI: tested .gitignore templates for machine learning, LLM and AI agent projects. Ignore model weights, checkpoints, datasets, notebooks, W&B/MLflow runs, vector DBs, .env API keys and Claude Code, Gemini CLI and Aider local files.",
+  "topics": ["gitignore", "gitignore-templates", "machine-learning", "ai", "llm", "deep-learning", "pytorch", "huggingface", "jupyter", "mlops", "claude-code", "ai-agents", "rag", "dotenv"],
+  "pages": true
+}

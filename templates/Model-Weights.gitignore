@@ -1,0 +1,41 @@
+# Model weights, checkpoints and exported models
+# Store these in a model registry, object storage, Git LFS, DVC or the Hugging Face Hub.
+
+# Hugging Face / PyTorch / safetensors
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+# (*.bin is broad: add "!path/to/needed.bin" for small binary fixtures you do want)
+
+# llama.cpp, Ollama imports and other local LLM formats
+*.gguf
+*.ggml
+
+# TensorFlow / Keras
+*.h5
+*.hdf5
+*.keras
+*.tflite
+saved_model/
+
+# ONNX, TensorRT, Core ML, OpenVINO
+*.onnx
+*.engine
+*.trt
+*.plan
+*.mlmodel
+*.mlpackage/
+
+# scikit-learn and generic pickles (also a security risk to load from strangers)
+*.joblib
+*.pkl
+*.pickle
+
+# Common checkpoint folders (root-anchored so code packages like src/app/models/ stay tracked)
+/checkpoints/
+checkpoint-*/
+/models/*
+!/models/.gitkeep
+!/models/README.md

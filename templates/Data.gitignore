@@ -1,0 +1,35 @@
+# Datasets and generated data
+# Commit small samples and the code that downloads/derives the data, not the data itself.
+
+# Root-level data folder; code packages named data/ elsewhere stay tracked
+/data/*
+!/data/.gitkeep
+!/data/README.md
+!/data/sample/
+
+/datasets/
+/downloads/
+
+# Large tabular / array formats (comment out if you keep small fixtures in git)
+*.parquet
+*.feather
+*.arrow
+*.npy
+*.npz
+*.h5ad
+*.tfrecord
+*.tfrecords
+*.lance
+
+# Compressed archives of data
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# Audio and video corpora
+*.wav
+*.flac
+*.mp3
+*.mp4

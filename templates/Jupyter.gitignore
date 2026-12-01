@@ -1,0 +1,15 @@
+# Jupyter, JupyterLab and notebook tooling
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.virtual_documents/
+.jupyter_ystore.db
+.jupyter/
+profile_default/
+ipython_config.py
+
+# marimo notebook caches and exports
+__marimo__/
+
+# Exported copies (regenerate from the notebook instead)
+*.nbconvert.ipynb

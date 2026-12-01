@@ -1,0 +1,25 @@
+# AI coding agents and assistants: ignore personal and generated files only.
+# Shared configuration (CLAUDE.md, AGENTS.md, .claude/settings.json, .claude/skills/,
+# .claude/agents/, .mcp.json, .cursor/rules/, .gemini/settings.json, .codex/config.toml,
+# .github/copilot-instructions.md) is meant to be COMMITTED, so it is not listed here.
+
+# Claude Code
+.claude/settings.local.json
+CLAUDE.local.md
+.claude/worktrees/
+
+# Gemini CLI
+.gemini/.env
+.gemini/worktrees/
+
+# Aider (chat history, input history, repo-map cache)
+.aider.chat.history.md
+.aider.input.history
+.aider.llm.history
+.aider.tags.cache.v*/
+
+# SpecStory (saved AI chat transcripts); remove this line if your team shares them
+.specstory/
+
+# Generic local agent scratch space
+.agent-scratch/

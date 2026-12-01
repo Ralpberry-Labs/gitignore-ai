@@ -1,0 +1,33 @@
+# Experiment tracking, training logs and run outputs
+
+# Weights & Biases
+wandb/
+
+# MLflow (local file store and artifacts)
+mlruns/
+mlartifacts/
+
+# TensorBoard (default SummaryWriter folder) and PyTorch Lightning
+/runs/
+lightning_logs/
+tb_logs/
+
+# Hydra
+/outputs/
+/multirun/
+
+# DVCLive, Aim, Neptune
+dvclive/
+.aim/
+.neptune/
+
+# Hugging Face Trainer default output folders
+/trainer_output/
+/tmp_trainer/
+
+# Optuna local storage
+optuna*.db
+
+# Profiler traces
+*.pt.trace.json
+*.prof

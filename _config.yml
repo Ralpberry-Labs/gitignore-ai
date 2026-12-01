@@ -1,0 +1,6 @@
+title: "gitignore for AI: .gitignore Templates for Machine Learning, LLM Apps and AI Coding Agents"
+description: "gitignore for AI: tested .gitignore templates for machine learning, LLM and AI agent projects. Ignore model weights, checkpoints, datasets, notebooks, W&B/MLflow runs, vector DBs, .env API keys and Claude Code, Gemini CLI and Aider local files."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

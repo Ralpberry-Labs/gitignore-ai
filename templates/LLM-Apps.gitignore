@@ -1,0 +1,35 @@
+# LLM and RAG application artifacts: local vector stores, caches, UI files
+
+# Local vector databases and indexes
+/chroma/
+/.chroma/
+/chroma_db/
+*.faiss
+/faiss_index/
+/lancedb/
+/.lancedb/
+qdrant_/storage/
+milvus_data/
+
+# LlamaIndex default persist folder
+/storage/
+
+# LangChain SQLite LLM cache (default file name)
+.langchain.db
+
+# Prompt and response caches, eval outputs
+/.cache/
+/llm_cache/
+*.cache.sqlite
+.promptfoo/
+promptfoo-output/
+
+# Gradio and Streamlit local files
+.gradio/
+/flagged/
+
+# Chainlit generated files
+/.files/
+
+# Local model servers
+/ollama_data/

@@ -1,0 +1,25 @@
+# Global gitignore for AI developers: personal files that should never be committed
+# in ANY repository. Install with:
+#   git config --global core.excludesFile ~/.config/git/ignore
+#   cp gitignore_global ~/.config/git/ignore
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+*.swp
+*~
+
+# Personal AI agent files
+.claude/settings.local.json
+CLAUDE.local.md
+.aider.chat.history.md
+.aider.input.history
+.aider.llm.history
+.aider.tags.cache.v*/
+
+# Local secrets that sometimes land in a repo by accident
+.env.local
